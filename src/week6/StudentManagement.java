@@ -30,7 +30,20 @@ public class StudentManagement {
 		for(String student:students) {
 			System.out.println(student);
 		}
+	}
+	public static void deleteStudent(String name) {
 		
+		if(students.remove(name)) {
+			
+			System.out.println(name+" record deleted.");
+			
+		}else {
+			
+			System.out.println(name+" record not found.");
+			
 		}
+		
+		
+	}
 }
 
