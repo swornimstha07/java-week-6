@@ -32,6 +32,8 @@ public class StudentManagement {
 		for(String student:students) {
 			System.out.println(student);
 		}
+	}
+	public static void deleteStudent(String name) {
 		
 	}
 	public static void searchStudent(String name) {
@@ -40,6 +42,17 @@ public class StudentManagement {
 		}else {
 			System.out.println(name + "not found");
 		}
+		
+		if(students.remove(name)) {
+			
+			System.out.println(name+" record deleted.");
+			
+		}else {
+			
+			System.out.println(name+" record not found.");
+			
+		}
+		
 		
 	}
 }
